@@ -1,0 +1,1 @@
+# body-art-studio-registry
